@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROYAL BARBER — Premium Erkaklar Sartaroshxonasi</title>
+    <!-- Google Fonts: Cinzel, Cormorant Garamond & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <div class="crown-icon"><i class="fa-solid fa-crown"></i></div>
+            <h2 class="loader-logo">ROYAL BARBER</h2>
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-crown"></i>
+                <span>ROYAL <strong>BARBER</strong></span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-i18n="nav_home">Bosh sahifa</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav_about">Biz haqimizda</a></li>
+                    <li><a href="#services" class="nav-link" data-i18n="nav_services">Xizmatlar</a></li>
+                    <li><a href="#barbers" class="nav-link" data-i18n="nav_barbers">Sartaroshlar</a></li>
+                    <li><a href="#gallery" class="nav-link" data-i18n="nav_gallery">Galereya</a></li>
+                    <li><a href="#prices" class="nav-link" data-i18n="nav_prices">Narxlar</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Aloqa</a></li>
+                </ul>
+                <div class="mobile-nav-actions">
+                    <a href="#booking" class="btn btn-gold mobile-book-btn" data-i18n="nav_book">Navbat olish</a>
+                </div>
+            </nav>
+
+            <div class="nav-controls">
+                <!-- Language Switcher -->
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uz">UZ</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+
+                <!-- Theme Toggle -->
+                <button id="themeToggle" class="icon-btn" aria-label="Toggle Theme" title="Dark / Light Mode">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+
+                <!-- Booking CTA -->
+                <a href="#booking" class="btn btn-gold nav-book-btn" data-i18n="nav_book">Navbat olish</a>
+
+                <!-- Mobile Hamburger -->
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-scissors"></i>
+                    <span data-i18n="hero_badge">PREMIUM BARBERSHOP & GROOMING LOUNGE</span>
+                </div>
+                <h1 class="hero-brand">ROYAL BARBER</h1>
+                <h2 class="hero-title" data-i18n="hero_title">Uslubingiz — sizning obro‘yingiz</h2>
+                <p class="hero-desc" data-i18n="hero_desc">
+                    Klassik an’analar va zamonaviy erkaklar uslubi uyg‘unlashgan makon. Har bir mijozga individual yondashuv, oliy darajadagi servis va mukammal natija.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#booking" class="btn btn-gold btn-lg">
+                        <span data-i18n="hero_btn_book">Navbat olish</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#services" class="btn btn-outline btn-lg" data-i18n="hero_btn_services">
+                        Xizmatlarni ko‘rish
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>8+</h3>
+                        <p data-i18n="stat_exp">Yillik tajriba</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3>15K+</h3>
+                        <p data-i18n="stat_clients">Mamnun mijozlar</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3>4.9 <i class="fa-solid fa-star gold-text"></i></h3>
+                        <p data-i18n="stat_rating">O‘rtacha reyting</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper reveal">
+                <div class="hero-frame">
+                    <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=900&q=85" alt="Royal Barber Master at work" class="hero-img">
+                    <div class="floating-card">
+                        <i class="fa-solid fa-award"></i>
+                        <div>
+                            <strong data-i18n="hero_card_title">VIP Xizmat</strong>
+                            <span data-i18n="hero_card_sub">100% Steril asboblar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container about-grid">
+            <div class="about-images reveal">
+                <div class="about-img-main">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=85" alt="Luxury Barbershop Interior">
+                </div>
+                <div class="about-img-sub">
+                    <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=85" alt="Barber Tools">
+                </div>
+                <div class="exp-badge">
+                    <span class="exp-num">EST.</span>
+                    <span class="exp-year">2018</span>
+                </div>
+            </div>
+
+            <div class="about-content reveal">
+                <span class="section-subtitle" data-i18n="about_sub">BIZ HAQIMIZDA</span>
+                <h2 class="section-title" data-i18n="about_title">Erkaklar uchun haqiqiy qirollik muhiti</h2>
+                <p class="about-text" data-i18n="about_p1">
+                    ROYAL BARBER — bu shunchaki sartaroshxona emas, balki zamonaviy jentlmenlar hordiq chiqaradigan, o‘z uslubini yangilaydigan va yuqori darajadagi parvarishga ega bo‘ladigan eksklyuziv klubdir.
+                </p>
+                <p class="about-text" data-i18n="about_p2">
+                    Biz jahon standartlaridagi kosmetika vositalari, eng so‘nggi texnologiyali uskunalar va xalqaro tajribaga ega ustalar jamoasini bir joyga jamladik.
+                </p>
+                <div class="about-features">
+                    <div class="feature-box">
+                        <i class="fa-solid fa-gem"></i>
+                        <div>
+                            <h4 data-i18n="feat1_title">Premium Kosmetika</h4>
+                            <p data-i18n="feat1_desc">Faqat original Yevropa va AQSH brendlari.</p>
+                        </div>
+                    </div>
+                    <div class="feature-box">
+                        <i class="fa-solid fa-mug-hot"></i>
+                        <div>
+                            <h4 data-i18n="feat2_title">Bepul Ichimliklar</h4>
+                            <p data-i18n="feat2_desc">Yangi damlangan qahva, choy va salqin ichimliklar.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-subtitle" data-i18n="serv_sub">XIZMATLARIMIZ</span>
+                <h2 class="section-title" data-i18n="serv_title">Mukammal Ko‘rinish Uchun Xizmatlar</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="services-grid" id="servicesGrid">
+                <!-- Services dynamically rendered via app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Barbers Section -->
+    <section id="barbers" class="barbers section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-subtitle" data-i18n="barb_sub">USTALAR JAMOASI</span>
+                <h2 class="section-title" data-i18n="barb_title">O‘z Ishining Haqiqiy Professionallari</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="barbers-grid" id="barbersGrid">
+                <!-- Barbers dynamically rendered via app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-subtitle" data-i18n="gal_sub">PORTFOLIO & GALEREYA</span>
+                <h2 class="section-title" data-i18n="gal_title">Ish Jarayoni va Natijalar</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="gallery-filters reveal">
+                <button class="filter-btn active" data-filter="all" data-i18n="gal_all">Barchasi</button>
+                <button class="filter-btn" data-filter="haircut" data-i18n="gal_hair">Soch turmaklari</button>
+                <button class="filter-btn" data-filter="process" data-i18n="gal_proc">Ish jarayoni</button>
+                <button class="filter-btn" data-filter="before-after" data-i18n="gal_ba">Oldin / Keyin</button>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery items dynamically rendered via app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <button class="lightbox-nav prev" id="lightboxPrev"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="Gallery Preview" id="lightboxImg">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+        <button class="lightbox-nav next" id="lightboxNext"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Pricing Table Section -->
+    <section id="prices" class="prices section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-subtitle" data-i18n="price_sub">NARXLAR JADVALI</span>
+                <h2 class="section-title" data-i18n="price_title">Shaffof va Hamyonbop Tariflar</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="pricing-wrapper reveal">
+                <!-- Standard Services Table -->
+                <div class="price-box">
+                    <div class="price-box-header">
+                        <i class="fa-solid fa-scissors"></i>
+                        <h3 data-i18n="price_std_title">Asosiy Xizmatlar</h3>
+                    </div>
+                    <ul class="price-list" id="standardPriceList">
+                        <!-- Rendered via JS -->
+                    </ul>
+                </div>
+
+                <!-- Premium & VIP Services Table -->
+                <div class="price-box premium-box">
+                    <div class="vip-ribbon" data-i18n="vip_badge">PREMIUM VIP</div>
+                    <div class="price-box-header">
+                        <i class="fa-solid fa-crown"></i>
+                        <h3 data-i18n="price_prem_title">Premium & Kompleks Xizmatlar</h3>
+                    </div>
+                    <ul class="price-list" id="premiumPriceList">
+                        <!-- Rendered via JS -->
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Online Booking Section -->
+    <section id="booking" class="booking section-padding">
+        <div class="container">
+            <div class="booking-container reveal">
+                <div class="booking-info">
+                    <span class="section-subtitle" data-i18n="book_sub">ONLAYN BAND QILISH</span>
+                    <h2 class="section-title" data-i18n="book_title">Vaqtingizni Tejang — Oldindan Navbat Oling</h2>
+                    <p data-i18n="book_desc">
+                        O‘zingizga ma’qul usta, xizmat turi va qulay vaqtni tanlang. Tizim band qilingan vaqtlarni avtomatik bloklaydi.
+                    </p>
+                    <div class="working-hours-card">
+                        <h4><i class="fa-regular fa-clock"></i> <span data-i18n="work_hours_title">Ish vaqtimiz</span></h4>
+                        <ul>
+                            <li><span data-i18n="days_mon_sat">Dushanba — Shanba:</span> <strong>09:00 – 22:00</strong></li>
+                            <li><span data-i18n="days_sun">Yakshanba:</span> <strong>10:00 – 20:00</strong></li>
+                        </ul>
+                    </div>
+
+                    <!-- My Bookings History (from LocalStorage) -->
+                    <div class="saved-bookings-box" id="savedBookingsBox">
+                        <h4><i class="fa-solid fa-calendar-check"></i> <span data-i18n="my_bookings">Sizning faol navbatlaringiz</span></h4>
+                        <div id="bookingsHistoryList" class="bookings-history-list"></div>
+                    </div>
+                </div>
+
+                <div class="booking-form-wrapper">
+                    <form id="bookingForm" class="booking-form">
+                        <div class="form-group">
+                            <label for="clientName" data-i18n="form_name">Ismingiz *</label>
+                            <div class="input-icon">
+                                <i class="fa-regular fa-user"></i>
+                                <input type="text" id="clientName" required placeholder="Masalan: Sardor Karimov">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="clientPhone" data-i18n="form_phone">Telefon raqamingiz *</label>
+                            <div class="input-icon">
+                                <i class="fa-solid fa-phone"></i>
+                                <input type="tel" id="clientPhone" required placeholder="+998 90 123 45 67">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="barberSelect" data-i18n="form_barber">Sartaroshni tanlang *</label>
+                                <select id="barberSelect" required>
+                                    <!-- Populated via JS -->
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="serviceSelect" data-i18n="form_service">Xizmatni tanlang *</label>
+                                <select id="serviceSelect" required>
+                                    <!-- Populated via JS -->
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="bookingDate" data-i18n="form_date">Sanani tanlang *</label>
+                                <input type="date" id="bookingDate" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="bookingTime" data-i18n="form_time">Vaqtni tanlang *</label>
+                                <select id="bookingTime" required>
+                                    <!-- Time slots generated dynamically based on booked slots -->
+                                </select>
+                            </div>
+                        </div>
+
+                        <div id="bookingAlert" class="booking-alert" style="display: none;"></div>
+
+                        <button type="submit" class="btn btn-gold btn-block">
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span data-i18n="form_submit">Navbatni tasdiqlash</span>
+                        </button>
+                    </form>
+
+                    <!-- Booking Confirmation Receipt -->
+                    <div id="bookingConfirmation" class="booking-confirmation" style="display: none;">
+                        <div class="confirm-icon"><i class="fa-solid fa-circle-check"></i></div>
+                        <h3 data-i18n="confirm_title">Navbatingiz muvaffaqiyatli tasdiqlandi!</h3>
+                        <p data-i18n="confirm_sub">Quyidagi ma’lumotlar saqlandi. Sizni kutib qolamiz!</p>
+                        <div class="receipt-details" id="receiptDetails"></div>
+                        <button type="button" id="newBookingBtn" class="btn btn-outline" data-i18n="confirm_new">
+                            Yana navbat olish
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-subtitle" data-i18n="test_sub">MIJOZLAR FIKRI</span>
+                <h2 class="section-title" data-i18n="test_title">Biz Haqimizda Nima Deyishadi?</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="testimonial-slider reveal">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <!-- Slides populated via JS -->
+                </div>
+                <div class="slider-controls">
+                    <button id="prevReview" class="slider-btn" aria-label="Previous"><i class="fa-solid fa-arrow-left"></i></button>
+                    <div class="slider-dots" id="sliderDots"></div>
+                    <button id="nextReview" class="slider-btn" aria-label="Next"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container contact-grid reveal">
+            <div class="contact-details">
+                <span class="section-subtitle" data-i18n="cont_sub">ALOQA VA MANZIL</span>
+                <h2 class="section-title" data-i18n="cont_title">Bizni Qanday Topish Mumkin?</h2>
+                
+                <div class="contact-items">
+                    <div class="contact-item">
+                        <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4 data-i18n="cont_addr_label">Manzilimiz</h4>
+                            <p data-i18n="cont_addr_val">Toshkent sh., Amir Temur shoh ko‘chasi, 108-uy (Minor metro yaqinida)</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="c-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                        <div>
+                            <h4 data-i18n="cont_phone_label">Telefon raqam</h4>
+                            <a href="tel:+998901234567" class="contact-link">+998 (90) 123-45-67</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="c-icon"><i class="fa-regular fa-clock"></i></div>
+                        <div>
+                            <h4 data-i18n="cont_hours_label">Ish tartibi</h4>
+                            <p data-i18n="cont_hours_val">Har kuni: 09:00 dan 22:00 gacha</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-action-btns">
+                    <a href="https://t.me/" target="_blank" rel="noopener" class="social-pill telegram">
+                        <i class="fa-brands fa-telegram"></i> Telegram
+                    </a>
+                    <a href="https://instagram.com/" target="_blank" rel="noopener" class="social-pill instagram">
+                        <i class="fa-brands fa-instagram"></i> Instagram
+                    </a>
+                    <a href="tel:+998901234567" class="social-pill call">
+                        <i class="fa-solid fa-phone"></i> <span data-i18n="call_now">Qo‘ng‘iroq qilish</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2996.190115149982!2d69.279737!3d41.326475!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b4a13f30001%3A0x8c1e164151e3e6f!2sAmir%20Temur%20Avenue%2C%20Tashkent%2C%20Uzbekistan!5e0!3m2!1sen!2s!4v1700000000000" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Royal Barber Location">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <i class="fa-solid fa-crown"></i>
+                    <span>ROYAL <strong>BARBER</strong></span>
+                </a>
+                <p data-i18n="footer_desc">
+                    Uslubingiz — sizning obro‘yingiz. Toshkentdagi eng nufuzli premium erkaklar sartaroshxonasi.
+                </p>
+                <div class="footer-socials">
+                    <a href="https://instagram.com/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://t.me/" target="_blank" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="https://youtube.com/" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4 data-i18n="footer_nav">Tezkor havolalar</h4>
+                <ul>
+                    <li><a href="#home" data-i18n="nav_home">Bosh sahifa</a></li>
+                    <li><a href="#about" data-i18n="nav_about">Biz haqimizda</a></li>
+                    <li><a href="#services" data-i18n="nav_services">Xizmatlar</a></li>
+                    <li><a href="#barbers" data-i18n="nav_barbers">Sartaroshlar</a></li>
+                    <li><a href="#prices" data-i18n="nav_prices">Narxlar</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4 data-i18n="footer_services">Top xizmatlar</h4>
+                <ul>
+                    <li><a href="#booking">Premium Haircut</a></li>
+                    <li><a href="#booking">Hair & Beard Combo</a></li>
+                    <li><a href="#booking">Fade Haircut</a></li>
+                    <li><a href="#booking">Beard Styling</a></li>
+                    <li><a href="#booking">Head Massage</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4 data-i18n="footer_contact">Bog‘lanish</h4>
+                <p><i class="fa-solid fa-location-dot gold-text"></i> <span data-i18n="cont_addr_val">Toshkent sh., Amir Temur shoh ko‘chasi, 108</span></p>
+                <p><i class="fa-solid fa-phone gold-text"></i> +998 (90) 123-45-67</p>
+                <p><i class="fa-regular fa-clock gold-text"></i> 09:00 – 22:00</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 <strong>ROYAL BARBER</strong>. <span data-i18n="footer_rights">Barcha huquqlar himoyalangan.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="app.js"></script>
+</body>
+</html>
